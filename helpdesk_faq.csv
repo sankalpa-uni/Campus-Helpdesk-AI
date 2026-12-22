@@ -1,0 +1,25 @@
+faq_id,office,question,answer
+EX1,Examinations,How do I apply for a repeat exam?,"Submit the repeat-exam form on the student portal within 14 days of the results release. The fee is LKR 500 per module, paid with the form."
+EX2,Examinations,I was sick on the exam day. What should I do?,"Submit a medical certificate from a government hospital to the Examinations Office within 7 days of the missed paper. If it is accepted, your next attempt counts as a first attempt."
+EX3,Examinations,When are results released and how do I ask for re-scrutiny?,"Results are released about 6 weeks after the last paper. You may request re-scrutiny within 14 days of the release; the fee is LKR 1,000 per paper."
+EX4,Examinations,Where can I get my exam timetable and admission card?,The timetable and your admission card can be downloaded from the student portal one week before the exams. Bring the admission card and your NIC to every paper.
+FI1,Finance,How do I pay my semester fees?,Pay by bank deposit to the university's account at People's Bank (use your student number as the reference) or by card on the student portal. Upload the deposit slip on the portal within 3 days.
+FI2,Finance,Can I pay late or in instalments?,"Request an instalment plan from the Finance Branch before the payment deadline. Payments after the deadline carry a late fee of LKR 2,000."
+FI3,Finance,How do I get a refund?,"If you withdraw within the first 4 weeks of the semester, submit the refund form with your bank details to the Finance Branch. Refunds take about 30 working days."
+FI4,Finance,My bursary or Mahapola payment is late. Who do I contact?,"Bursary and Mahapola instalments are paid monthly, usually by the 10th. Check your status with the Welfare Branch if a payment has not arrived by the 15th."
+LI1,Library,What are the library opening hours?,The main library is open 8:00 to 20:00 on weekdays and 9:00 to 16:00 on Saturdays. During exam weeks it stays open until 22:00.
+LI2,Library,How many books can I borrow and can I renew them?,"Undergraduates can borrow 3 books for 14 days. You can renew each book once online, unless someone has reserved it."
+LI3,Library,What are the fines for late or lost books?,The overdue fine is LKR 10 per book per day. A lost book is charged at its replacement cost plus 20 percent.
+LI4,Library,How do I access e-journals and databases from home?,"Log in to the library's off-campus proxy with your student email address. IEEE Xplore, ScienceDirect and JSTOR are available through it."
+IT1,IT Services,The campus Wi-Fi is not connecting. What should I do?,"Connect to eduroam with your full student email address and portal password. If it still fails, forget the network and reconnect, or visit the IT helpdesk to reset your Wi-Fi profile."
+IT2,IT Services,I forgot my student portal or LMS password.,"Use 'Forgot password' on the portal; a reset code is sent to your registered mobile number. If your number has changed, bring your student ID to the IT helpdesk."
+IT3,IT Services,How do I activate my student email and Microsoft 365?,Your student email is activated within 48 hours of registration. Log in at office.com with it to use Teams and install the Office apps free on up to 5 devices.
+IT4,IT Services,When can I use the computer labs and how does printing work?,Computer labs are open 8:00 to 18:00 on weekdays. Each student has 100 free printed pages per semester; top up more at the IT helpdesk.
+HO1,Hostel,How do I apply for hostel accommodation?,"Apply on the welfare portal before the semester starts. Places are given by distance from your home address, with priority for first-year students."
+HO2,Hostel,Something in my hostel room is broken. How do I report it?,Report it on the hostel maintenance form or tell your warden. Most repairs are done within 3 working days; urgent water or electrical faults are attended the same day.
+HO3,Hostel,What are the visitor and curfew rules in the hostel?,Visitors may meet residents in the common area until 18:00. Hostel gates close at 22:00; tell the warden in advance if you will return late.
+HO4,Hostel,How do I change rooms or leave the hostel?,Give a written request to your warden. Before leaving the hostel you must complete the clearance form and return your key.
+RE1,Registration,How do I register for modules or add and drop them?,Register for modules on the student portal. You can add or drop optional modules during the first 2 weeks of the semester.
+RE2,Registration,I lost my student ID card. How do I get a new one?,Bring a police report and pay LKR 500 at Student Affairs. The new card is ready in about 5 working days.
+RE3,Registration,How do I get a letter confirming I am a student?,Request a student status letter on the student portal. It is ready to collect from Student Affairs in 3 working days.
+RE4,Registration,Can I postpone my studies for a semester?,"Apply to the Faculty Board for a deferment or leave of absence, with reasons and any supporting documents, before mid-semester."

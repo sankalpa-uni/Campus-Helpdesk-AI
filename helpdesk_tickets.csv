@@ -1,0 +1,145 @@
+ticket_id,text,office,faq_id,split
+T001,"I failed IT2002 last semester, how do I sit the paper again?",Examinations,EX1,train
+T002,What is the process to register for repeat examinations for two modules?,Examinations,EX1,test
+T003,Missed the pass mark for Statistics by 3 marks. Can I re-sit and how much does it cost?,Examinations,EX1,train
+T004,Is there a deadline to apply for repeats after the results come out?,Examinations,EX1,train
+T005,"hi, my friend said repeat form is online now, where do I submit it and how much is the payment",Examinations,EX1,test
+T006,"I need to redo the Database Systems exam, what should I do?",Examinations,EX1,train
+T007,I had dengue during the final exams and missed two papers. Will I lose my attempt?,Examinations,EX2,train
+T008,How do I submit a medical for an exam I could not attend?,Examinations,EX2,test
+T009,My grandmother passed away the day before the exam and I could not come. Is there any consideration?,Examinations,EX2,train
+T010,Does a private hospital medical certificate get accepted for a missed exam?,Examinations,EX2,train
+T011,"I was admitted to hospital on 12th March, the day of my IT3005 paper. Please advise.",Examinations,EX2,test
+T012,Got fever on exam day and stayed home. what documents do I need to hand in and by when?,Examinations,EX2,train
+T013,When will the second year first semester results be published?,Examinations,EX3,train
+T014,I think my Data Mining paper was marked wrongly. Can I get it re-checked?,Examinations,EX3,test
+T015,How long after the exams do we usually get the results?,Examinations,EX3,train
+T016,What is the fee for re-scrutiny of an answer script?,Examinations,EX3,train
+T017,My grade shows an F but I answered everything. Is there a way to appeal the marks?,Examinations,EX3,test
+T018,"Results are delayed again, any idea of the release date for the CS exams?",Examinations,EX3,train
+T019,Where do I download the admission card for the upcoming finals?,Examinations,EX4,train
+T020,The exam timetable is not showing on my portal yet. When will it be available?,Examinations,EX4,test
+T021,Do I need to bring my NIC as well as the admission card to the exam hall?,Examinations,EX4,train
+T022,My admission card has a spelling mistake in my name. What should I do before the exam?,Examinations,EX4,train
+T023,Can I get a printed copy of the examination time table somewhere?,Examinations,EX4,test
+T024,"I lost my admission card, can I still sit for the paper tomorrow?",Examinations,EX4,train
+T025,What is the account number to deposit the semester fee?,Finance,FI1,train
+T026,Can I pay the course fee online with a debit card?,Finance,FI1,test
+T027,"I deposited the money at the bank, where do I upload the slip?",Finance,FI1,train
+T028,How do I pay the second instalment of the registration payment?,Finance,FI1,train
+T029,My father paid the fees but the portal still shows unpaid. We have the slip.,Finance,FI1,test
+T030,Which bank should I go to for paying the annual tuition charge?,Finance,FI1,train
+T031,I can't pay the full amount this month because of family issues. Can I pay in parts?,Finance,FI2,train
+T032,What happens if I pay the semester fee one week after the deadline?,Finance,FI2,test
+T033,Is there a penalty for late payment of fees?,Finance,FI2,train
+T034,Can I get an extension for the payment deadline? My salary comes on the 25th.,Finance,FI2,train
+T035,Is it possible to split the fees into three monthly payments?,Finance,FI2,test
+T036,The deadline passed yesterday and I still haven't paid. How much extra will it be?,Finance,FI2,train
+T037,I paid the hostel fee twice by mistake. How do I get my money back?,Finance,FI3,train
+T038,I am withdrawing from the degree. Can I get the semester fee back?,Finance,FI3,test
+T039,How long does it take to receive a refund after submitting the form?,Finance,FI3,train
+T040,Where is the refund application form and what bank details do you need?,Finance,FI3,train
+T041,I dropped the course in week 2. Am I eligible for a refund?,Finance,FI3,test
+T042,"Overpaid my fees by 15,000 rupees, please tell me how to claim it back.",Finance,FI3,train
+T043,I haven't received my Mahapola for two months. Who should I talk to?,Finance,FI4,train
+T044,When is the bursary paid each month?,Finance,FI4,test
+T045,My scholarship money did not come to my account this month.,Finance,FI4,train
+T046,Is there a delay in the Mahapola payments for the 2024 batch?,Finance,FI4,train
+T047,How can I check whether my bursary instalment was released?,Finance,FI4,test
+T048,"Mahapola not credited yet, it is already the 20th. Please help.",Finance,FI4,train
+T049,What time does the library close on weekdays?,Library,LI1,train
+T050,Is the library open on Saturdays?,Library,LI1,test
+T051,Does the library stay open late during the exam period?,Library,LI1,train
+T052,Can I study in the library until 10 pm next week? Exams start Monday.,Library,LI1,train
+T053,Is the reading room open on Poya days or Sundays?,Library,LI1,test
+T054,what are the library hours,Library,LI1,train
+T055,How many books can a first year student borrow at once?,Library,LI2,train
+T056,Can I extend the due date of a book I borrowed?,Library,LI2,test
+T057,How long can I keep a library book?,Library,LI2,train
+T058,I want to renew 'Introduction to Machine Learning' online. Is that possible?,Library,LI2,train
+T059,Is there a limit on borrowing reference books for the semester?,Library,LI2,test
+T060,Can I borrow 5 books for my final year project?,Library,LI2,train
+T061,I returned a book 10 days late. How much is the fine?,Library,LI3,train
+T062,I lost a library book on the bus. What do I have to pay?,Library,LI3,test
+T063,Do I have to clear library fines before the exams?,Library,LI3,train
+T064,What is the penalty for an overdue book?,Library,LI3,train
+T065,The book I borrowed got water damaged during the floods. What happens now?,Library,LI3,test
+T066,"My library account shows a fine of 300 rupees, can you explain?",Library,LI3,train
+T067,How can I read IEEE papers from home for my literature review?,Library,LI4,train
+T068,Is there remote access to ScienceDirect for students?,Library,LI4,test
+T069,I can't download journal articles off campus. What login should I use?,Library,LI4,train
+T070,Do we have access to JSTOR and how do I log in?,Library,LI4,train
+T071,How do I use the library databases when I'm not at university?,Library,LI4,test
+T072,The research paper site asks me to pay. Do students get free access through the library?,Library,LI4,train
+T073,My laptop doesn't connect to eduroam anymore after the Windows update.,IT Services,IT1,train
+T074,What username do I use for the university Wi-Fi?,IT Services,IT1,test
+T075,"Wi-Fi keeps disconnecting in the faculty building, can someone check?",IT Services,IT1,train
+T076,My phone says 'authentication failed' when I join the campus network.,IT Services,IT1,train
+T077,How do I get internet access in the lecture halls?,IT Services,IT1,test
+T078,"internet not working in my laptop at the canteen area, it worked last week",IT Services,IT1,train
+T079,I forgot the password for the LMS and the assignment is due tonight!,IT Services,IT2,train
+T080,How can I reset my student portal password?,IT Services,IT2,test
+T081,My account is locked after too many wrong passwords.,IT Services,IT2,train
+T082,The password reset code goes to my old phone number. What can I do?,IT Services,IT2,train
+T083,"Can't log in to Moodle, it says invalid credentials.",IT Services,IT2,test
+T084,I need to change the mobile number linked to my portal account.,IT Services,IT2,train
+T085,My student email account is not working yet. I registered 3 days ago.,IT Services,IT3,train
+T086,Do students get free Microsoft Office?,IT Services,IT3,test
+T087,How do I install Word and Excel with my university account?,IT Services,IT3,train
+T088,"I can't join the Teams meeting for the lecture, it asks for a licence.",IT Services,IT3,train
+T089,Where do I find my university email address and first password?,IT Services,IT3,test
+T090,Is OneDrive storage available for students?,IT Services,IT3,train
+T091,What are the opening hours of the computer lab?,IT Services,IT4,train
+T092,How many free pages can I print each semester?,IT Services,IT4,test
+T093,My printing quota is finished. How do I add more?,IT Services,IT4,train
+T094,Can I use the lab PCs to install Python for my project?,IT Services,IT4,train
+T095,Is the computer lab open on weekends?,IT Services,IT4,test
+T096,"Printer in lab 2 says insufficient balance, what does that mean?",IT Services,IT4,train
+T097,How can I get a room in the university hostel? I'm from Jaffna.,Hostel,HO1,train
+T098,When does the hostel application open for the new academic year?,Hostel,HO1,test
+T099,What is the criteria to get hostel facilities?,Hostel,HO1,train
+T100,I am a first year student. Am I guaranteed a hostel place?,Hostel,HO1,train
+T101,Can I apply for the hostel in the middle of the semester?,Hostel,HO1,test
+T102,"my home is in Matara, can I get accommodation near campus?",Hostel,HO1,train
+T103,The fan in our room has not worked for a week.,Hostel,HO2,train
+T104,There is no water in the third floor bathrooms of the girls' hostel.,Hostel,HO2,test
+T105,"Our room door lock is broken, who fixes it?",Hostel,HO2,train
+T106,The ceiling is leaking when it rains. How do I report this?,Hostel,HO2,train
+T107,Lights in the corridor near room 214 are not working.,Hostel,HO2,test
+T108,"The water heater sparked and stopped working, it's dangerous.",Hostel,HO2,train
+T109,Can my parents visit me in the hostel on Sunday?,Hostel,HO3,train
+T110,What time do the hostel gates close at night?,Hostel,HO3,test
+T111,I have a late lab session. Will I be allowed into the hostel after 10?,Hostel,HO3,train
+T112,Are friends from other faculties allowed into our rooms?,Hostel,HO3,train
+T113,Is there a curfew for residents?,Hostel,HO3,test
+T114,"my brother is coming to drop some things, until what time can he stay?",Hostel,HO3,train
+T115,I want to move to another room because of a noisy roommate.,Hostel,HO4,train
+T116,How do I vacate the hostel at the end of the year?,Hostel,HO4,test
+T117,What is the clearance procedure when leaving the hostel?,Hostel,HO4,train
+T118,Can I swap rooms with my friend in block B?,Hostel,HO4,train
+T119,I found a boarding place outside. How do I give up my hostel room?,Hostel,HO4,test
+T120,Do I need to return my hostel key to someone before going home for good?,Hostel,HO4,train
+T121,How do I enrol for the optional modules this semester?,Registration,RE1,train
+T122,Can I drop Computer Graphics and take Machine Learning instead?,Registration,RE1,test
+T123,What is the last day to add or drop a course unit?,Registration,RE1,train
+T124,The portal won't let me select the elective module. What should I do?,Registration,RE1,train
+T125,I forgot to register for IT3005. Is it too late?,Registration,RE1,test
+T126,How many credits do I need to register for in second year?,Registration,RE1,train
+T127,I lost my student ID card at the bus stand.,Registration,RE2,train
+T128,How do I get a replacement university identity card?,Registration,RE2,test
+T129,My ID card is broken in half. Can I get a new one?,Registration,RE2,train
+T130,What is the charge for a new student card?,Registration,RE2,train
+T131,Do I need a police entry to replace a lost ID?,Registration,RE2,test
+T132,Without an ID card the security won't let me in. How fast can I get a duplicate?,Registration,RE2,train
+T133,I need a letter for my bank account saying I am a full-time student.,Registration,RE3,train
+T134,Can the university give a letter for my visa application?,Registration,RE3,test
+T135,How do I request a student confirmation letter for an internship?,Registration,RE3,train
+T136,My scholarship provider needs proof of enrolment.,Registration,RE3,train
+T137,How long does it take to get a status letter?,Registration,RE3,test
+T138,Need an official letter for a train season ticket concession.,Registration,RE3,train
+T139,I need to take a semester off for medical treatment.,Registration,RE4,train
+T140,Can I postpone my degree for one year because of family reasons?,Registration,RE4,test
+T141,What is the procedure for a leave of absence?,Registration,RE4,train
+T142,I got a full-time job offer. Can I pause my studies and come back later?,Registration,RE4,train
+T143,How do I defer my registration to the next batch?,Registration,RE4,test
+T144,Is there a deadline to apply for a deferment?,Registration,RE4,train
